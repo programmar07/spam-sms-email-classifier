@@ -48,13 +48,3 @@ URGENT: Your bank account has been locked. Click here to verify your identity.
 
 You have been selected for a free iPhone. Reply YES to claim.
 ```
-
----
-
-### ✍️ Author
-
-Partho Sarothi Das
-📍 Dhaka, Bangladesh
-Aspiring Data Scientist | Building practical ML projects
-
----
